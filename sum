@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحتي الأولى</title>
+</head>
+<body>
+
+    <h1>مرحباً بك!</h1>
+    <p>هذه أول صفحة HTML لي.</p>
+
+    <h2>روابط</h2>
+    <a href="https://www.google.com" target="_blank">اذهب إلى جوجل</a>
+
+    <h2>صورة</h2>
+    <img src="https://via.placeholder.com/150" alt="صورة تجريبية">
+
+    <h2>قائمة</h2>
+    <ul>
+        <li>عنصر 1</li>
+        <li>عنصر 2</li>
+        <li>عنصر 3</li>
+    </ul>
+
+</body>
+</
